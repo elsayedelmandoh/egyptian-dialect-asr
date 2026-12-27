@@ -1,9 +1,5 @@
 # Egyptian Dialect ASR
 
-## Demo
-
-Also on YouTube: [egyptian-dialect-asr - one clip transcribed and scored](https://youtu.be/YjWMFjoey0w).
-
 ## Table of Contents
 
 - [Overview](#overview)
@@ -49,6 +45,8 @@ The first run downloads about 920 MB of dataset files plus the model. Audio and 
 ## Demo
 
 [![The pipeline running in a terminal: one clip transcribed and scored](docs/media/demo-poster.png)](docs/media/demo.mp4)
+
+Also on YouTube: [egyptian-dialect-asr - one clip transcribed and scored](https://youtu.be/YjWMFjoey0w).
 
 Sixteen seconds of the pipeline running in a terminal: `scripts/05_demo_clip.py` writes one
 23-second clip from a held-out programme to a 16 kHz mono WAV file, transcribes it with
