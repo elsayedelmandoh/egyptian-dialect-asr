@@ -13,11 +13,11 @@
 
 ## Overview
 
-"Voices of the Pharaohs: New Techniques in Arabic Speech Recognition for the Egyptian Dialect" was proposed for AIC-2, the AI track of the 8th [International Competition of the Military Technical College (ICMTC)](https://aic.conferences.ekb.eg/). The [Military Technical College competition directory](https://www.mtc.edu.eg/mtcwebsite/Competition.aspx) also lists the event.
+A speech recognition pipeline for the Egyptian dialect: it prepares a corpus of Egyptian broadcast speech, adapts [multilingual Whisper tiny](https://huggingface.co/openai/whisper-tiny) on it with noise, overlap and speed augmentation, and scores the baseline and the adapted checkpoint on the same held-out clips with word and character error rate. The corpus is the [MGB-3 Egyptian Arabic mirror](https://huggingface.co/datasets/MightyStudent/Egyptian-ASR-MGB-3). Everything runs on a CPU.
 
-The [original abstract](notebook.ipynb) described SpeechT5, MMS, PyDub, SpeechRecognition, more than 100 hours of Egyptian Arabic speech, and speaker diarization. The repository previously held the abstract, the [blank team proposal form](paper/ICMTC%202024%20_%20AIC.pdf), and the [competition rules and format](paper/info.pdf), but no audio, implementation, or results.
+The project started as an entry for AIC-2, the AI track of the 8th [International Competition of the Military Technical College (ICMTC)](https://aic.conferences.ekb.eg/); the [Military Technical College competition directory](https://www.mtc.edu.eg/mtcwebsite/Competition.aspx) also lists the event. The entry was "Voices of the Pharaohs: New Techniques in Arabic Speech Recognition for the Egyptian Dialect", and its [abstract](notebook.ipynb) described SpeechT5, MMS, PyDub, SpeechRecognition, more than 100 hours of Egyptian Arabic speech and speaker diarization. The repository then held the abstract, the [blank team proposal form](paper/ICMTC%202024%20_%20AIC.pdf) and the [competition rules and format](paper/info.pdf), with no audio, implementation or results.
 
-This implementation is a separate experiment. It adapts [multilingual Whisper tiny](https://huggingface.co/openai/whisper-tiny) on the [MGB-3 Egyptian Arabic mirror](https://huggingface.co/datasets/MightyStudent/Egyptian-ASR-MGB-3). The 2024 rules prohibited fine-tuning an existing speech-to-text model, so this is neither a competition submission nor a reproduction of the original experiment. There is no hosted demo: the transcription runs locally with the commands below.
+The implementation here is a separate experiment, not the entry itself: the 2024 rules prohibited fine-tuning an existing speech-to-text model, so this is neither a competition submission nor a reproduction of the original abstract, and speaker diarization is not part of it. There is no hosted demo; the transcription runs locally with the commands below.
 
 ## Key Features
 
