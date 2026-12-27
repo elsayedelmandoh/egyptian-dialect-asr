@@ -41,6 +41,24 @@ Applied per training clip, at random:
 
 Peak normalisation follows the augmentation chain. As a result, any gain applied immediately before normalisation has no independent effect.
 
+## Reproducing the checkpoint
+
+The checkpoint is not in the repository. Regenerate it with the same recipe:
+
+```sh
+python scripts/02_train.py --output-dir checkpoints/tiny-augmented --steps 500 \
+    --eval-every 125 --eval-samples 16 --seed 7
+```
+
+That is one CPU process of about 15 minutes at roughly 1.4 s per step. The run writes
+`train_log.csv` and `run_meta.json` next to the checkpoint.
+
+Re-run on 27 December 2026 on a fresh 2 GB CPU box, the same command reproduced the training
+log step for step (final training loss 1.5991) and the evaluation came back within a fraction
+of a point of the table above: clean WER 74.28% against 74.42%, noisy WER and CER identical at
+124.21% and 73.31%, overlap WER 131.50% against 131.09%. One word of 727 moves the clean number
+by 0.14 points, so treat the second decimal as run-to-run noise, not a measurement.
+
 ## Evaluation
 
 12 evenly spaced clips out of 124 held-out segments, covering all 5 held-out programmes (302.976 s), transcribed under all three conditions with a 160-token output cap. The clean-only fine-tuning control was not run. WER and CER are corpus-level: total substitutions, deletions and insertions over
