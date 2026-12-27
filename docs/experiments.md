@@ -43,7 +43,10 @@ Peak normalisation follows the augmentation chain. As a result, any gain applied
 
 ## Reproducing the checkpoint
 
-The checkpoint is not in the repository. Regenerate it with the same recipe:
+The checkpoint is not in the repository. It is published at
+[elsayedelmandoh/egyptian-dialect-asr-whisper-tiny](https://huggingface.co/elsayedelmandoh/egyptian-dialect-asr-whisper-tiny),
+so the numbers below can be checked without training anything. To rebuild it from scratch, use the
+same recipe:
 
 ```sh
 python scripts/02_train.py --output-dir checkpoints/tiny-augmented --steps 500 \

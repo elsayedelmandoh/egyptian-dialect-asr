@@ -72,7 +72,7 @@ The two synthetic rows are the limit of that adaptation, not a second result. A 
 
 Read them with the sample size in mind: 12 clips, so these are not estimates for the full test set or for real recordings of overlapping speakers. WER can exceed 100% when insertions push the total edits above the number of reference words.
 
-Re-running the same recipe on a fresh box reproduced the training log and the noisy row exactly, and the clean row within 0.2 WER points (74.28%), so the second decimal is run-to-run noise rather than a measurement.
+Re-running the same recipe on a fresh box reproduced the training log and the noisy row exactly, and the clean row within 0.2 WER points (74.28%), so the second decimal is run-to-run noise rather than a measurement. The checkpoint itself is published at [elsayedelmandoh/egyptian-dialect-asr-whisper-tiny](https://huggingface.co/elsayedelmandoh/egyptian-dialect-asr-whisper-tiny) if you would rather score it than retrain it.
 
 ![WER and CER by test condition, and WER during training on a separate validation slice](docs/images/results.png)
 
